@@ -15,7 +15,6 @@
     <sonar.exclusions>
       src/main/java/**/configuration/**/*
     </sonar.exclusions>
-    <parsson.version>1.1.9</parsson.version>
   </properties>
 
   <dependencies>
@@ -28,12 +27,6 @@
     <dependency>
       <groupId>jakarta.json</groupId>
       <artifactId>jakarta.json-api</artifactId>
-    </dependency>
-
-    <dependency>
-      <groupId>org.eclipse.parsson</groupId>
-      <artifactId>parsson</artifactId>
-      <version>${parsson.version}</version>
     </dependency>
 
     <dependency>
